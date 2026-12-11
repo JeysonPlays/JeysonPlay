@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="ttBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#051319"/>
+      <stop offset="50%" stop-color="#090c18"/>
+      <stop offset="100%" stop-color="#1e0717"/>
+    </linearGradient>
+    <filter id="ttBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+    <filter id="ttNeon" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#ttBg)"/>
+  <circle cx="430" cy="340" r="220" fill="#00f2ea" fill-opacity="0.18" filter="url(#ttBlur)"/>
+  <circle cx="850" cy="370" r="220" fill="#ff0050" fill-opacity="0.2" filter="url(#ttBlur)"/>
+
+  <!-- Flowing Neon Ribbons -->
+  <path d="M-40 480 C 260 280, 460 610, 740 330 C 940 130, 1120 260, 1340 160" fill="none" stroke="#00f2ea" stroke-width="10" stroke-opacity="0.55" filter="url(#ttNeon)"/>
+  <path d="M-40 530 C 280 330, 480 650, 760 370 C 960 170, 1140 300, 1340 210" fill="none" stroke="#ff0050" stroke-width="8" stroke-opacity="0.55" filter="url(#ttNeon)"/>
+
+  <!-- 3D Glass Vertical Phone Frame -->
+  <g transform="translate(520, 115)">
+    <rect x="0" y="0" width="240" height="470" rx="38" fill="#0c1222" fill-opacity="0.88" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+    <rect x="16" y="18" width="208" height="434" rx="26" fill="#070a14"/>
+
+    <!-- Glitch Music Note inside -->
+    <g transform="translate(56, 136)">
+      <path d="M74 20 V128 A34 34 0 1 1 48 96 V50 L118 76 V42 C96 40 82 32 74 20 Z" fill="#00f2ea" transform="translate(-7,-5)" opacity="0.9"/>
+      <path d="M74 20 V128 A34 34 0 1 1 48 96 V50 L118 76 V42 C96 40 82 32 74 20 Z" fill="#ff0050" transform="translate(7,5)" opacity="0.9"/>
+      <path d="M74 20 V128 A34 34 0 1 1 48 96 V50 L118 76 V42 C96 40 82 32 74 20 Z" fill="#ffffff"/>
+    </g>
+
+    <!-- Equalizer bars -->
+    <g fill="#00f2ea" opacity="0.85">
+      <rect x="50" y="366" width="12" height="34" rx="6"/>
+      <rect x="72" y="346" width="12" height="54" rx="6" fill="#ff0050"/>
+      <rect x="94" y="358" width="12" height="42" rx="6"/>
+      <rect x="116" y="334" width="12" height="66" rx="6" fill="#ffffff"/>
+      <rect x="138" y="354" width="12" height="46" rx="6" fill="#ff0050"/>
+      <rect x="160" y="364" width="12" height="36" rx="6"/>
+    </g>
+  </g>
+</svg>
